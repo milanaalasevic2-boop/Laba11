@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap сетка</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding: 20px; }
+        .block { padding: 20px; margin-bottom: 20px; border-radius: 8px; }
+        .news { background: #e3f2fd; }
+        .ads { background: #fff3e0; }
+        .sidebar { background: #f3e5f5; }
+        .post { background: white; padding: 15px; margin: 10px 0; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4">Адаптивная сетка</h1>
+
+        <div class="row">
+
+            <div class="col-12 col-xl-8">
+                <div class="block news">
+                    <h3>Главная новость</h3>
+                    <p>Текст главной новости</p>
+
+                    <div class="row">
+                        <div class="col-12 col-md-6"><div class="post">Пост 1</div></div>
+                        <div class="col-12 col-md-6"><div class="post">Пост 2</div></div>
+                        <div class="col-12 col-md-6"><div class="post">Пост 3</div></div>
+                        <div class="col-12 col-md-6"><div class="post">Пост 4</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-xl-4">
+                <!-- БЛОК 3: Рекламный баннер -->
+                <div class="block ads order-first order-xl-0">
+                    <h3>Рекламный баннер</h3>
+                    <p>Акция: Скидка 20%</p>
+                </div>
+
+                <div class="block sidebar">
+                    <h3>Боковая панель</h3>
+                    <p>Ссылки и информация</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
